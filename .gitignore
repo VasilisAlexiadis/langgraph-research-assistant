@@ -1,0 +1,75 @@
+# -------------------------------
+# Python build and cache files
+# -------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+
+# -------------------------------
+# Virtual environments
+# -------------------------------
+.venv/
+venv/
+env/
+ENV/
+
+# -------------------------------
+# OS and IDE files
+# -------------------------------
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# -------------------------------
+# Environment / credentials
+# -------------------------------
+.env
+*.env
+.env.local
+.env.*.local
+
+# -------------------------------
+# Application data & databases
+# -------------------------------
+*.db
+*.sqlite
+*.sqlite3
+*.pkl
+*.pickle
+*.joblib
+*.npy
+*.npz
+
+# -------------------------------
+# FAISS and model artifacts
+# -------------------------------
+*.index
+*.h5
+*.pt
+*.bin
+*.model
+*.ckpt
+
+# -------------------------------
+# Logs and temporary files
+# -------------------------------
+logs/
+*.log
+*.tmp
+*.bak
+.cache/
+__MACOSX/
+
+# -------------------------------
+# Output folders (if you generate reports or results)
+# -------------------------------
+outputs/
+results/
+artifacts/
